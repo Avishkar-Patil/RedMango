@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36202.13 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RedMangoApi", "RedMangoApi.csproj", "{EB443C1A-2945-4FEE-B76F-D049418B1B43}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{EB443C1A-2945-4FEE-B76F-D049418B1B43}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{EB443C1A-2945-4FEE-B76F-D049418B1B43}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{EB443C1A-2945-4FEE-B76F-D049418B1B43}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{EB443C1A-2945-4FEE-B76F-D049418B1B43}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {D92E3089-598C-4D79-B822-D59721A5B0D9}
+	EndGlobalSection
+EndGlobal
